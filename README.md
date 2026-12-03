@@ -15,7 +15,7 @@
 
 ---
 
-## Installation
+## 🌏 Environment Setup
 
 Clone the repository and build the environment.
 
@@ -31,9 +31,9 @@ bash build_env.sh
 
 ---
 
-# Dataset Preparation
+## 🚀 Dataset Preparation
 
-## 1. Download the pre-training datasets
+### 1. Download the pre-training datasets
 
 ```bash
 python ./pt_dataset/1_SpatialCorpus_download.py
@@ -80,7 +80,7 @@ python ./ft_dataset/2_mask_liver_genes.py
 
 ---
 
-# Pre-training
+## Pre-training
 
 Run
 
@@ -90,7 +90,7 @@ bash run_pretrain_full.sh
 
 ---
 
-# Extract Embeddings
+## Extract Embeddings
 
 Extract embeddings for all downstream datasets.
 
@@ -104,11 +104,9 @@ CUDA_VISIBLE_DEVICES=0 python -u get_embedding.py \
 
 ---
 
-# Downstream Evaluation
+## Downstream Evaluation
 
-## Multi-Granularity Cell-Type Annotation
-
-### Mouse Brain Aging
+### Mouse Brain Aging (Multi-Granularity Cell-Type Annotation)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -116,7 +114,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
     --only msbrain_cross
 ```
 
-### Mouse Brain EAE
+### Mouse Brain EAE (Multi-Granularity Cell-Type Annotation)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -126,21 +124,18 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
 
 ---
 
-## Rare Cell-Type Identification
-
-### Mouse Brain Aging
+### Mouse Brain Aging (Rare Cell-Type Identification)
 
 Run all cells in
 
 ```
 MsBrain_1_0_COP.ipynb
+MsBrain_4_0_COP.ipynb
 ```
 
 ---
 
-## Niche-Level Prediction
-
-### Human Bowel (Crohn's Disease)
+### Human Bowel (Crohn's Disease) (Niche-Level Prediction)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -148,7 +143,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
     --only human_bowel
 ```
 
-### Human Lung NSCLC
+### Human Lung NSCLC (Niche-Level Prediction)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -158,9 +153,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
 
 ---
 
-## Organ-Level Prediction
-
-### Human Embryo
+### Human Embryo (Organ-Level Prediction)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -170,9 +163,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
 
 ---
 
-## Cell-Type Signature Score Prediction
-
-### Mouse Liver
+### Mouse Liver (Cell-Type Signature Score Prediction)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -182,9 +173,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
 
 ---
 
-## Cell-Type Annotation
-
-### Mouse Retina
+### Mouse Retina (Cell-Type Annotation)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
@@ -194,9 +183,7 @@ CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \
 
 ---
 
-## Spatial Imputation
-
-### Mouse Hepatocellular Carcinoma
+### Mouse Hepatocellular Carcinoma (Spatial Imputation)
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -u ./evaluations/run_contexst_mlp_probing.py \

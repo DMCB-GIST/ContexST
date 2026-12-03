@@ -1,0 +1,71 @@
+{
+  "model": "contexst/ContexST_full",
+  "task": "scilifelab_ISS_mouse_cross",
+  "group": "CNTRL",
+  "level": "medium",
+  "obs_field": "Annotation 2 (medium)",
+  "train_stems": [
+    "scilifelab_ISS_mouse_EAE_MS_R01_B_CNTRL_PEAK",
+    "scilifelab_ISS_mouse_EAE_MS_R02_B_CNTRL_PEAK"
+  ],
+  "test_stem": "scilifelab_ISS_mouse_EAE_MS_R03_B_CNTRL_PEAK",
+  "n_classes": 16,
+  "n_train_total": 45941,
+  "n_test_total": 19092,
+  "macro_f1_mean": 0.6715422230408103,
+  "macro_f1_std": 0.012071565031293835,
+  "balanced_acc_mean": 0.644035008560966,
+  "balanced_acc_std": 0.011176255818641614,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_macro_f1": 0.7714638702706498,
+      "test_macro_f1": 0.6840620586683143,
+      "test_balanced_acc": 0.6535515776152216,
+      "n_train": 36752,
+      "n_valid": 9189,
+      "n_test": 19092
+    },
+    {
+      "seed": 43,
+      "valid_macro_f1": 0.7094490875336975,
+      "test_macro_f1": 0.6552312201934739,
+      "test_balanced_acc": 0.6283478985588721,
+      "n_train": 36752,
+      "n_valid": 9189,
+      "n_test": 19092
+    },
+    {
+      "seed": 44,
+      "valid_macro_f1": 0.7009238512274681,
+      "test_macro_f1": 0.6753333902606431,
+      "test_balanced_acc": 0.6502055495088044,
+      "n_train": 36752,
+      "n_valid": 9189,
+      "n_test": 19092
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "split": {
+      "train": 0.8,
+      "valid": 0.2,
+      "test_stem": "scilifelab_ISS_mouse_EAE_MS_R03_B_CNTRL_PEAK",
+      "stratified_on": "label"
+    },
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "classifier": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)"
+  },
+  "saved_at": "2026-05-06T19:33:01",
+  "preds_npz_path": "./results/contexst/ContexST_full/scilifelab_ISS_mouse_CNTRL_medium.preds.npz"
+}

@@ -1,0 +1,82 @@
+{
+  "model": "contexst/ContexST_full",
+  "train_stems": [
+    "human_bowel_CD_b_2",
+    "human_bowel_CD_b_14",
+    "human_bowel_CD_b_15"
+  ],
+  "test_stems": [
+    "human_bowel_CD_c_5",
+    "human_bowel_CD_c_13",
+    "human_bowel_CD_c_14"
+  ],
+  "label_col": "niche",
+  "n_classes": 5,
+  "n_train_total": 15306,
+  "n_test_total": 13651,
+  "macro_f1_mean": 0.7278061834872753,
+  "macro_f1_std": 0.01305260744215568,
+  "balanced_acc_mean": 0.6789363530870834,
+  "balanced_acc_std": 0.014344873599368748,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_macro_f1": 0.8963365081195285,
+      "test_macro_f1": 0.7387855014771195,
+      "test_balanced_acc": 0.6939543649538721,
+      "n_train": 12244,
+      "n_valid": 3062,
+      "n_test": 13651
+    },
+    {
+      "seed": 43,
+      "valid_macro_f1": 0.8960314708327729,
+      "test_macro_f1": 0.7094655800166759,
+      "test_balanced_acc": 0.6596160141404537,
+      "n_train": 12244,
+      "n_valid": 3062,
+      "n_test": 13651
+    },
+    {
+      "seed": 44,
+      "valid_macro_f1": 0.8972651029331835,
+      "test_macro_f1": 0.7351674689680303,
+      "test_balanced_acc": 0.6832386801669248,
+      "n_train": 12244,
+      "n_valid": 3062,
+      "n_test": 13651
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "split": {
+      "train": 0.8,
+      "valid": 0.2,
+      "test_dataset": [
+        "human_bowel_CD_c_5",
+        "human_bowel_CD_c_13",
+        "human_bowel_CD_c_14"
+      ],
+      "stratified_on": "label"
+    },
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "classifier": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)",
+    "drop_label_values": [
+      "nan",
+      "NaN",
+      ""
+    ]
+  },
+  "saved_at": "2026-07-30T15:55:35",
+  "preds_npz_path": "./results/contexst/ContexST_full/human_bowel__b_to_c__niche.preds.npz"
+}

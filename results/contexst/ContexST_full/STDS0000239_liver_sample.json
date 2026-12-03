@@ -1,0 +1,100 @@
+{
+  "model": "contexst/ContexST_full",
+  "task": "liver_sample",
+  "stems": {
+    "sample": "STDS0000239_STSP0007401_D17_FR4_processed"
+  },
+  "cell_types": [
+    "Cholangiocyte",
+    "Monocyte",
+    "KC",
+    "Fibroblast",
+    "HSC",
+    "LSEC",
+    "B_cell",
+    "T_cell",
+    "LPLC",
+    "PC_LVEC",
+    "PP_LVEC",
+    "Neutrophil",
+    "NK",
+    "cDC",
+    "pDC",
+    "ILC1",
+    "VSMC"
+  ],
+  "n_cells": 47060,
+  "mean_cell_pearson_mean": 0.8414145964550007,
+  "mean_cell_pearson_std": 0.0005157888938250464,
+  "median_cell_pearson_mean": 0.8819944163163503,
+  "median_cell_pearson_std": 0.00012031025006050752,
+  "mse_mean": 0.013995094845692316,
+  "mse_std": 5.785745184540877e-05,
+  "rmse_mean": 0.11830061425765355,
+  "rmse_std": 0.00024469500292175503,
+  "mae_mean": 0.0689639722307523,
+  "mae_std": 0.00039590826510985013,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_mse_standardized": 0.9296527449181503,
+      "test_mean_cell_pearson": 0.8409084847615101,
+      "test_median_cell_pearson": 0.8820317089557648,
+      "test_n_valid_cells": 9412,
+      "test_mse": 0.014047008939087391,
+      "test_rmse": 0.11852008104324341,
+      "test_mae": 0.06884005665779114,
+      "n_train": 32941,
+      "n_valid": 4707,
+      "n_test": 9412
+    },
+    {
+      "seed": 43,
+      "valid_mse_standardized": 0.8261966493180114,
+      "test_mean_cell_pearson": 0.8421225649194803,
+      "test_median_cell_pearson": 0.8818320035934448,
+      "test_n_valid_cells": 9412,
+      "test_mse": 0.014023909345269203,
+      "test_rmse": 0.11842259019613266,
+      "test_mae": 0.06949879229068756,
+      "n_train": 32941,
+      "n_valid": 4707,
+      "n_test": 9412
+    },
+    {
+      "seed": 44,
+      "valid_mse_standardized": 0.853827502065786,
+      "test_mean_cell_pearson": 0.8412127396840113,
+      "test_median_cell_pearson": 0.8821195363998413,
+      "test_n_valid_cells": 9412,
+      "test_mse": 0.013914366252720356,
+      "test_rmse": 0.1179591715335846,
+      "test_mae": 0.06855306774377823,
+      "n_train": 32941,
+      "n_valid": 4707,
+      "n_test": 9412
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "regressor": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)",
+    "y_standardized": true,
+    "proportion_y": false,
+    "proportion_method": null,
+    "major_only": false,
+    "device": "cuda"
+  },
+  "saved_at": "2026-06-17T12:31:02",
+  "preds_npz_path": "./results/contexst/ContexST_full/STDS0000239_liver_sample.preds.npz"
+}

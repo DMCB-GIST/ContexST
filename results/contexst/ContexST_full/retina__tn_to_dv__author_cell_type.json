@@ -1,0 +1,82 @@
+{
+  "model": "contexst/ContexST_full",
+  "train_stems": [
+    "mouse_retina_TN3_2.0",
+    "mouse_retina_TN3_3.0",
+    "mouse_retina_TN3_5.0"
+  ],
+  "test_stems": [
+    "mouse_retina_DV2_1.0",
+    "mouse_retina_DV2_4.0",
+    "mouse_retina_DV3_5.0"
+  ],
+  "label_col": "author_cell_type",
+  "n_classes": 7,
+  "n_train_total": 35563,
+  "n_test_total": 25300,
+  "macro_f1_mean": 0.8470411583930324,
+  "macro_f1_std": 0.004076933143237046,
+  "balanced_acc_mean": 0.8230954085718399,
+  "balanced_acc_std": 0.007219974195096029,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_macro_f1": 0.907856208798692,
+      "test_macro_f1": 0.8519857550950763,
+      "test_balanced_acc": 0.8327400440729154,
+      "n_train": 28450,
+      "n_valid": 7113,
+      "n_test": 25300
+    },
+    {
+      "seed": 43,
+      "valid_macro_f1": 0.8910240822448438,
+      "test_macro_f1": 0.842000728742361,
+      "test_balanced_acc": 0.8153700242348586,
+      "n_train": 28450,
+      "n_valid": 7113,
+      "n_test": 25300
+    },
+    {
+      "seed": 44,
+      "valid_macro_f1": 0.8961948331934453,
+      "test_macro_f1": 0.8471369913416599,
+      "test_balanced_acc": 0.8211761574077457,
+      "n_train": 28450,
+      "n_valid": 7113,
+      "n_test": 25300
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "split": {
+      "train": 0.8,
+      "valid": 0.2,
+      "test_dataset": [
+        "mouse_retina_DV2_1.0",
+        "mouse_retina_DV2_4.0",
+        "mouse_retina_DV3_5.0"
+      ],
+      "stratified_on": "label"
+    },
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "classifier": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)",
+    "drop_label_values": [
+      "nan",
+      "NaN",
+      ""
+    ]
+  },
+  "saved_at": "2026-05-15T18:59:00",
+  "preds_npz_path": "./results/contexst/ContexST_full/retina__tn_to_dv__author_cell_type.preds.npz"
+}

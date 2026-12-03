@@ -1,0 +1,68 @@
+{
+  "model": "contexst/ContexST_full",
+  "train_stems": [
+    "nanostring_lung_annotated_lung9_4",
+    "nanostring_lung_annotated_lung13"
+  ],
+  "test_stem": "nanostring_lung_annotated_lung5_0",
+  "label_col": "niche",
+  "n_classes": 5,
+  "n_train_total": 168824,
+  "n_test_total": 98000,
+  "macro_f1_mean": 0.5999343880066095,
+  "macro_f1_std": 0.01117678319385204,
+  "balanced_acc_mean": 0.5956530902638273,
+  "balanced_acc_std": 0.008568515761785413,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_macro_f1": 0.8796323624384128,
+      "test_macro_f1": 0.6140865417945875,
+      "test_balanced_acc": 0.6061978989583187,
+      "n_train": 135059,
+      "n_valid": 33765,
+      "n_test": 98000
+    },
+    {
+      "seed": 43,
+      "valid_macro_f1": 0.881577490062661,
+      "test_macro_f1": 0.5867617439462043,
+      "test_balanced_acc": 0.5852101491226518,
+      "n_train": 135059,
+      "n_valid": 33765,
+      "n_test": 98000
+    },
+    {
+      "seed": 44,
+      "valid_macro_f1": 0.876855034290265,
+      "test_macro_f1": 0.5989548782790366,
+      "test_balanced_acc": 0.5955512227105115,
+      "n_train": 135059,
+      "n_valid": 33765,
+      "n_test": 98000
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "split": {
+      "train": 0.8,
+      "valid": 0.2,
+      "test_section": "nanostring_lung_annotated_lung5_0",
+      "stratified_on": "label"
+    },
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "classifier": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)"
+  },
+  "saved_at": "2026-05-04T23:53:18",
+  "preds_npz_path": "./results/contexst/ContexST_full/nanostring_lung_loo__lung5_0__merged__niche.preds.npz"
+}

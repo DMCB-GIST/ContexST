@@ -1,0 +1,102 @@
+{
+  "model": "contexst/ContexST_full",
+  "task": "liver_cross_dy1_to_dt2",
+  "stems": {
+    "train": "STDS0000239_STSP0007400_D0_DY1_processed",
+    "test": "STDS0000239_STSP0007399_D0_DT2_processed"
+  },
+  "cell_types": [
+    "Cholangiocyte",
+    "Monocyte",
+    "KC",
+    "Fibroblast",
+    "HSC",
+    "LSEC",
+    "B_cell",
+    "T_cell",
+    "LPLC",
+    "PC_LVEC",
+    "PP_LVEC",
+    "Neutrophil",
+    "NK",
+    "cDC",
+    "pDC",
+    "ILC1",
+    "VSMC"
+  ],
+  "n_cells_train_slice": 37647,
+  "n_cells_test_slice": 42665,
+  "mean_cell_pearson_mean": 0.767714348434363,
+  "mean_cell_pearson_std": 0.009384884541072374,
+  "median_cell_pearson_mean": 0.8290425340334574,
+  "median_cell_pearson_std": 0.009557999740415877,
+  "mse_mean": 0.007613931316882372,
+  "mse_std": 0.00021900904776450065,
+  "rmse_mean": 0.08724873761336009,
+  "rmse_std": 0.0012604789707247569,
+  "mae_mean": 0.04561340312163035,
+  "mae_std": 0.0016523364914871924,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_mse_standardized": 0.9252562202314746,
+      "test_mean_cell_pearson": 0.7643204046372892,
+      "test_median_cell_pearson": 0.8204541206359863,
+      "test_n_valid_cells": 42665,
+      "test_mse": 0.007713965140283108,
+      "test_rmse": 0.08782918006181717,
+      "test_mae": 0.04677243158221245,
+      "n_train": 30117,
+      "n_valid": 7530,
+      "n_test": 42665
+    },
+    {
+      "seed": 43,
+      "valid_mse_standardized": 0.9300306645755367,
+      "test_mean_cell_pearson": 0.7805232484239478,
+      "test_median_cell_pearson": 0.8423762321472168,
+      "test_n_valid_cells": 42665,
+      "test_mse": 0.007310059387236834,
+      "test_rmse": 0.0854988843202591,
+      "test_mae": 0.043276671320199966,
+      "n_train": 30117,
+      "n_valid": 7530,
+      "n_test": 42665
+    },
+    {
+      "seed": 44,
+      "valid_mse_standardized": 0.9375241326313541,
+      "test_mean_cell_pearson": 0.7582993922418523,
+      "test_median_cell_pearson": 0.8242972493171692,
+      "test_n_valid_cells": 42665,
+      "test_mse": 0.007817769423127174,
+      "test_rmse": 0.088418148458004,
+      "test_mae": 0.04679110646247864,
+      "n_train": 30117,
+      "n_valid": 7530,
+      "n_test": 42665
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "regressor": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)",
+    "y_standardized": true,
+    "proportion_y": false,
+    "proportion_method": null,
+    "major_only": false,
+    "device": "cuda"
+  },
+  "saved_at": "2026-06-17T12:35:55",
+  "preds_npz_path": "./results/contexst/ContexST_full/STDS0000239_liver_cross_dy1_to_dt2.preds.npz"
+}

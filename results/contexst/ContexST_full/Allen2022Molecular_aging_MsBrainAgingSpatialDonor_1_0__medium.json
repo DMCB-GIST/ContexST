@@ -1,0 +1,63 @@
+{
+  "model": "contexst/ContexST_full",
+  "stem": "Allen2022Molecular_aging_MsBrainAgingSpatialDonor_1_0",
+  "level": "medium",
+  "n_classes": 23,
+  "n_cells": 20986,
+  "macro_f1_mean": 0.8209893965275509,
+  "macro_f1_std": 0.014469564905537729,
+  "balanced_acc_mean": 0.7988527646391385,
+  "balanced_acc_std": 0.008913851091174452,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_macro_f1": 0.8480570861497625,
+      "test_macro_f1": 0.8289700296641547,
+      "test_balanced_acc": 0.7996837872236892,
+      "n_train": 14689,
+      "n_valid": 2099,
+      "n_test": 4198
+    },
+    {
+      "seed": 43,
+      "valid_macro_f1": 0.8878805783677148,
+      "test_macro_f1": 0.8333173085361368,
+      "test_balanced_acc": 0.8093306992209391,
+      "n_train": 14689,
+      "n_valid": 2099,
+      "n_test": 4198
+    },
+    {
+      "seed": 44,
+      "valid_macro_f1": 0.8485570007805014,
+      "test_macro_f1": 0.8006808513823611,
+      "test_balanced_acc": 0.7875438074727872,
+      "n_train": 14689,
+      "n_valid": 2099,
+      "n_test": 4198
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "split": {
+      "train": 0.7,
+      "valid": 0.1,
+      "test": 0.2,
+      "stratified_on": "label"
+    },
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "classifier": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)"
+  },
+  "saved_at": "2026-05-04T23:34:21",
+  "preds_npz_path": "./results/contexst/ContexST_full/Allen2022Molecular_aging_MsBrainAgingSpatialDonor_1_0__medium.preds.npz"
+}

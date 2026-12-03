@@ -1,0 +1,93 @@
+{
+  "model": "contexst/ContexST_full",
+  "task": "liver_genepred",
+  "train_stems": [
+    "human_liver_hepatocellular_carcinoma_1014_0",
+    "human_liver_hepatocellular_carcinoma_122_0"
+  ],
+  "test_stem": "human_liver_hepatocellular_carcinoma_1012_0",
+  "mask_tag": "hvg",
+  "mask_seed": null,
+  "n_targets": 50,
+  "n_train": 215013,
+  "n_test": 278106,
+  "rmse_mean": 1.2630129984970009,
+  "rmse_std": 0.003253529682402578,
+  "mse_mean": 1.595212419827779,
+  "mse_std": 0.008218104747432222,
+  "mae_mean": 0.6260433594385783,
+  "mae_std": 0.00447731273385182,
+  "mean_gene_pearson_mean": 0.3025224506855011,
+  "mean_gene_pearson_std": 0.0007495165300818476,
+  "median_gene_pearson_mean": 0.2765355408191681,
+  "median_gene_pearson_std": 0.007278634165661111,
+  "mean_cell_pearson_mean": 0.5513286342596236,
+  "mean_cell_pearson_std": 0.002088285120718549,
+  "median_cell_pearson_mean": 0.5994366308053335,
+  "median_cell_pearson_std": 0.003213385460800319,
+  "per_seed": [
+    {
+      "seed": 42,
+      "valid_mse_standardized": 0.8236057719515026,
+      "test_mse": 1.59540855884552,
+      "test_rmse": 1.263094833670663,
+      "test_mae": 0.619717538356781,
+      "test_mean_gene_pearson": 0.30355367064476013,
+      "test_median_gene_pearson": 0.28397199511528015,
+      "test_mean_cell_pearson": 0.5523119931783007,
+      "test_median_cell_pearson": 0.6005223989486694,
+      "n_train": 172010,
+      "n_valid": 43003,
+      "n_test": 278106
+    },
+    {
+      "seed": 43,
+      "valid_mse_standardized": 0.8179516639884227,
+      "test_mse": 1.6051779985427856,
+      "test_rmse": 1.2669561944056258,
+      "test_mae": 0.6289665102958679,
+      "test_mean_gene_pearson": 0.3022192120552063,
+      "test_median_gene_pearson": 0.27898108959198,
+      "test_mean_cell_pearson": 0.5484252840006287,
+      "test_median_cell_pearson": 0.5950721502304077,
+      "n_train": 172010,
+      "n_valid": 43003,
+      "n_test": 278106
+    },
+    {
+      "seed": 44,
+      "valid_mse_standardized": 0.8179879443594414,
+      "test_mse": 1.5850507020950317,
+      "test_rmse": 1.2589879674147135,
+      "test_mae": 0.6294460296630859,
+      "test_mean_gene_pearson": 0.30179446935653687,
+      "test_median_gene_pearson": 0.26665353775024414,
+      "test_mean_cell_pearson": 0.5532486255999416,
+      "test_median_cell_pearson": 0.6027153432369232,
+      "n_train": 172010,
+      "n_valid": 43003,
+      "n_test": 278106
+    }
+  ],
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "valid_share": 0.2,
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "early_stop_patience": 10,
+    "regressor": "Linear-GELU-Linear-GELU-Linear (3-layer MLP)",
+    "loss": "MSE (on standardized targets)",
+    "y_standardized": true,
+    "device": "cuda"
+  },
+  "saved_at": "2026-06-17T13:08:30",
+  "preds_npz_path": "./results/contexst/ContexST_full/liver_genepred__1014_122_to_1012__hvg.preds.npz"
+}

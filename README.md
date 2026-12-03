@@ -9,7 +9,7 @@
 - 
 ---
 
-## 💽 Pre-processed training datasets, checkpoint and embeddings
+## 💽 Pre-processed training datasets, checkpoints, embeddings and Technical Appendix
 
 - **Drive**: [https://drive.google.com/drive/folders/1gCTkEyb-jOqYOqf77NiYlQr59qITuRpx?usp=sharing]
 

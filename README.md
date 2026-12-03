@@ -73,8 +73,8 @@ Then execute
 ```bash
 python ./pt_dataset/4_convert_ensmusg_to_ensg.py
 python ./pt_dataset/5_preprocess_st_vocab.py
-python ./pt_dataset/6_convert_to_zarr.py
-python ./pt_dataset/7_move_ft_files.py
+python ./pt_dataset/6_move_ft_files.py
+python ./pt_dataset/7_convert_to_zarr.py
 ```
 
 Prepare downstream datasets.

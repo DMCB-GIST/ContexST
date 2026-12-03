@@ -5,7 +5,7 @@
 Clone the repository and build the environment.
 
 ```bash
-git clone "upon-acceptance"
+git clone https://github.com/DMCB-GIST/ContexST.git
 cd ContexST
 
 conda create -n contexst_env python=3.10.18

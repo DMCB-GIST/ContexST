@@ -1,6 +1,6 @@
 """
 Default usage:
-    python pt_dataset/convert_to_zarr.py \
+    python pt_dataset/7_convert_to_zarr.py \
         --input_dir pt_dataset/st_vocab_filter \
         --output_dir pt_dataset/st_vocab_filter_zarr_full \
         --n_neighbors 1023 \

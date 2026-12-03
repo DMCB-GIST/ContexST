@@ -11,6 +11,8 @@
 
 ## 💽 Pre-processed training datasets, checkpoints, embeddings and Technical Appendix
 
+Access requests will be approved as quickly as possible (Google Drive).
+
 - **Drive**: [https://drive.google.com/drive/folders/1gCTkEyb-jOqYOqf77NiYlQr59qITuRpx?usp=sharing]
 
 ---

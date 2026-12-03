@@ -1,5 +1,9 @@
 # ContexST
 
+Our model is pretrained on 69,355,092 cells from 1,610 slices.
+Spatial transcriptomics assay technologies: MERFISH, Slide-seq, Stereo-seq, ISS, Xenium, CosMx (Details on Techical Appendix)
+
+
 ![Overview](main_figure/Overview_figure.png)
 
 ## 💽 Corpus from

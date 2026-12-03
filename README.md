@@ -1,5 +1,20 @@
 # ContexST
 
+![Overview](main_figure/Overview_figure.png)
+
+## 💽 Corpus from
+
+- **SpatialCorpus-110M**: [https://huggingface.co/datasets/theislab/SpatialCorpus-110M]
+- **SToCorpus-88M**: [https://huggingface.co/datasets/Toycat/SToCorpus-88M]
+- 
+---
+
+## 💽 Pre-processed training datasets, checkpoint and embeddings
+
+- **Drive**: [https://drive.google.com/drive/folders/1gCTkEyb-jOqYOqf77NiYlQr59qITuRpx?usp=sharing]
+
+---
+
 ## Installation
 
 Clone the repository and build the environment.
